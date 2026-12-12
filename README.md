@@ -6,7 +6,7 @@ AYUSH JIVANI
 
 SQL
 
-VIDEO LINK :
+VIDEO LINK : https://github.com/ayushjivani082/SQL_practical_smart-library-management-system/tree/dba6a71da19399447ee5d5c0855339cf11eed367/SQL_smart%20library%20management%20system
 
 
 
